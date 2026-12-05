@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hey, I'm Sid 👋
 
-<!--
-**Sid-infinity/Sid-infinity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Learn. Practice. Outperform.**
 
-Here are some ideas to get you started:
+Complete beginner on GitHub. Currently focused on building real projects, documenting the journey, and getting better every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Currently Learning**
+- Git & GitHub
+- HTML, CSS & JavaScript
+- Building in public
+
+**Projects**
+- [Beginner’s Beacon](https://Sid-infinity.github.io) — My first public project
+
+---
+
+📍 Building one step at a time
